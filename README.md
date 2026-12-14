@@ -1,14 +1,15 @@
+# AnyIMG Converter
+
+[Free browser-based JPEG, PNG, WebP, AVIF, BMP and ICO image converter]
+
 Git Hosted: https://aislopapps.github.io/anyimg/
 
 
-AnyIMG Converter
-
-
-Convert images between formats quickly, right in your browser.
+## Convert images between formats quickly, right in your browser
 I wanted a way to convert images fast and add free... so I got AI to 100% vibe code this for me.
 
 AnyIMG Converter is a lightweight, single-page image conversion tool. Add one image or a batch, choose an output format, adjust the conversion settings, and download the converted files individually or together as a ZIP archive.
-Features
+## Features
 - Browser-based processing: images are decoded and converted in your browser; the app does not upload image files to an AnyIMG server.
 - Add images your way: browse for files, drag and drop them, or paste image files from your clipboard.
 - Batch conversion: queue multiple images and convert them together.
