@@ -32,10 +32,10 @@ BMP	Uses the app's built-in encoder; transparency is flattened using the selecte
 ICO	Created from a PNG image and resized to a maximum side of 256 pixels.
 
 
-Input files
+## Input files
 The file picker accepts common image files, including JPG/JPEG, PNG, GIF, WebP, SVG, AVIF, BMP, ICO and TIFF. Actual decoding depends on the browser's image support. A file appearing in the queue does not guarantee that the browser can decode it.
 
-Known limitations
+## Known limitations
 - Animated GIF and animated WebP files are converted from their first frame only. This tool does not preserve animation.
 - Transparency is flattened for JPEG and BMP. Choose the background colour before converting those formats.
 - AVIF conversion requires the AVIF encoder module to load from esm.sh; a network connection is needed for that dependency. Other supported formats can still work if AVIF is unavailable.
@@ -55,7 +55,7 @@ Publish it as a static website
 AnyIMG is a static HTML/CSS/JavaScript app and can be hosted by a static website provider.
 
 
-Contributing
+## Contributing
 Suggestions, bug reports and improvements are welcome. When reporting a conversion issue, include:
 - Your browser and operating system.
 - The input file format and approximate file size.
@@ -64,7 +64,7 @@ Suggestions, bug reports and improvements are welcome. When reporting a conversi
 Please do not upload private or sensitive images in public issue reports.
 
 
-MIT License
+## MIT License
 
 Copyright (c) 2026 Sub0Kanzai
 
