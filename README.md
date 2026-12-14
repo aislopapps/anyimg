@@ -8,7 +8,8 @@ Git Hosted: https://aislopapps.github.io/anyimg/
 ## Convert images between formats quickly, right in your browser
 I wanted a way to convert images fast and add free... so I got AI to 100% vibe code this for me.
 <img width="1064" height="748" alt="Screenshot" src="https://github.com/user-attachments/assets/62e73d38-8511-4098-a78d-f7716be60037" />
-<img width="1920" height="1080" alt="Real Results" src="https://github.com/user-attachments/assets/da0d914d-d0e4-47cd-8efb-1d327f02276b" />
+## The following results image is Lossless:
+<img width="1920" height="1080" alt="Results" src="https://github.com/user-attachments/assets/a210b43c-8786-4a2e-b6e3-2db2b7064aa6" />
 
 
 AnyIMG Converter is a lightweight, single-page image conversion tool. Add one image or a batch, choose an output format, adjust the conversion settings, and download the converted files individually or together as a ZIP archive.
